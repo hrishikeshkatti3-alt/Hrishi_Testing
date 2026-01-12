@@ -1,0 +1,26 @@
+product_id,product_name,category,subcategory,brand,unit_price,stock_qty,active
+P1000,Wireless Mouse,Peripherals,Mouse,ZenTech,1499,122,True
+P1001,Mechanical Keyboard,Peripherals,Keyboard,KeyMaster,4999,455,True
+P1002,27in 4K Monitor,Displays,Monitor,VividView,18999,368,True
+P1003,USB-C Hub,Accessories,Hub,Portify,2499,290,True
+P1004,Noise Cancelling Headphones,Audio,Headphones,QuietSound,9999,126,True
+P1005,Webcam HD,Cameras,Webcam,ClearCam,2999,91,True
+P1006,Gaming Chair,Furniture,Chair,ErgoSeat,12999,208,True
+P1007,Portable SSD 1TB,Storage,SSD,FlashBox,8999,40,True
+P1008,Smartphone Case,Accessories,Case,GuardPro,799,122,True
+P1009,Laptop Stand,Accessories,Stand,RiseBase,1599,141,True
+P1010,Bluetooth Speaker,Audio,Speaker,BoomBeat,3499,486,True
+P1011,Fitness Tracker,Wearables,Tracker,StepFit,6499,234,True
+P1012,Action Camera,Cameras,Camera,ClipShot,11999,350,True
+P1013,Drone Mini,Drones,Drone,AirFly,29999,478,True
+P1014,E-reader,Readers,E-reader,LeafRead,8999,107,True
+P1015,Smartwatch,Wearables,Watch,TimeSync,14999,392,True
+P1016,Graphics Tablet,Tablets,Tablet,DrawPro,17999,119,True
+P1017,Portable Projector,Projectors,Projector,BeamLite,15999,379,True
+P1018,LED Desk Lamp,Lighting,Lamp,GlowLine,1299,171,True
+P1019,External HDD 2TB,Storage,HDD,StoreMax,6999,150,True
+P1020,Microphone USB,Audio,Microphone,VoiceCast,3999,169,True
+P1021,VR Headset,VR,Headset,Immersi,23999,328,True
+P1022,Wi-Fi Router AX,Networking,Router,NetSwift,7999,277,True
+P1023,Power Bank 20k,Power,Battery,VoltPlus,1999,363,False
+P1024,USB-C Cable,Cables,Cable,LinkLine,399,433,True

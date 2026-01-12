@@ -1,0 +1,26 @@
+customer_id,first_name,last_name,email,phone,city,state,country,signup_date
+C1000,Aarav,Sharma,aarav.sharma@example.com,+91-995822412,Bengaluru,Karnataka,India,2024-01-21
+C1001,Diya,Patel,diya.patel@example.com,+91-924942603,Mumbai,Maharashtra,India,2023-07-11
+C1002,Rahul,Mehta,rahul.mehta@example.com,+91-913356886,Delhi,Delhi,India,2023-10-04
+C1003,Sneha,Rao,sneha.rao@example.com,+91-946913810,Hyderabad,Telangana,India,2023-06-10
+C1004,Ananya,Gupta,ananya.gupta@example.com,+91-942868828,Pune,Maharashtra,India,2024-04-04
+C1005,Vikram,Singh,vikram.singh@example.com,+91-939958838,Chennai,Tamil Nadu,India,2023-11-10
+C1006,Priya,Iyer,priya.iyer@example.com,+91-928728463,Kolkata,West Bengal,India,2023-01-22
+C1007,Rohan,Nair,rohan.nair@example.com,+91-923756669,Ahmedabad,Gujarat,India,2023-09-10
+C1008,Ishita,Jain,ishita.jain@example.com,+91-983197857,Jaipur,Rajasthan,India,2024-07-14
+C1009,Kunal,Khan,kunal.khan@example.com,+91-921668732,Surat,Gujarat,India,2024-04-19
+C1010,Neha,Kumar,neha.kumar@example.com,+91-989254563,Lucknow,Uttar Pradesh,India,2023-02-28
+C1011,Sanjay,Desai,sanjay.desai@example.com,+91-966629388,Indore,Madhya Pradesh,India,2024-05-25
+C1012,Meera,Menon,meera.menon@example.com,+91-914265799,Bhopal,Madhya Pradesh,India,2024-11-12
+C1013,Tarun,Bose,tarun.bose@example.com,+91-913999315,Coimbatore,Tamil Nadu,India,2024-04-20
+C1014,Nisha,Chatterjee,nisha.chatterjee@example.com,+91-922575562,Nagpur,Maharashtra,India,2024-11-30
+C1015,Kabir,Yadav,kabir.yadav@example.com,+91-939345092,Visakhapatnam,Andhra Pradesh,India,2023-07-09
+C1016,Pooja,Joshi,pooja.joshi@example.com,+91-941227216,Noida,Uttar Pradesh,India,2024-11-17
+C1017,Aditya,Verma,aditya.verma@example.com,+91-977827638,Gurugram,Haryana,India,2024-07-16
+C1018,Riya,Kulkarni,riya.kulkarni@example.com,+91-990801586,Mysuru,Karnataka,India,2024-07-20
+C1019,Arjun,Reddy,arjun.reddy@example.com,+91-913561597,Kochi,Kerala,India,2023-09-01
+C1020,Maya,Das,maya.das@example.com,+91-985329037,Thiruvananthapuram,Kerala,India,2024-05-19
+C1021,Rakesh,Chauhan,rakesh.chauhan@example.com,+91-936687537,Vadodara,Gujarat,India,2023-05-11
+C1022,Sakshi,Shukla,sakshi.shukla@example.com,+91-997226012,Patna,Bihar,India,2024-04-29
+C1023,Harsh,Pandey,harsh.pandey@example.com,+91-983140807,Ranchi,Jharkhand,India,2024-10-08
+C1024,Lavanya,Gowda,lavanya.gowda@example.com,+91-966306997,Hubballi,Karnataka,India,2023-01-21
