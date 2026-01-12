@@ -1,0 +1,4 @@
+%python
+customers = spark.read.csv("/Volumes/dbw_sbox/default/hrishi_voulume/customers.csv",header = True,inferSchema = True)
+
+customers.write.format("delta").mode("overwrite").saveAsTable("dbw_sbox.default.temp_raw_customers")
